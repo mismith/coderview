@@ -1,4 +1,4 @@
-@font-face{font-family:'glyph';src:url('/archive/glyph.ttf') format('truetype');font-weight:normal;font-style:normal}
+.cv-glyph svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:middle}
 #archive-notice {position:fixed;top:0;left:0;right:0;z-index:1000;min-height:25px;padding:5px 12px;box-sizing:border-box;background:#303336;color:#ddd;font:12px/1.5 sans-serif}
 #archive-notice button {float:right;background:transparent;border:0;color:#ddd;text-decoration:underline;cursor:pointer;font:inherit}
 #columns {padding-top:30px;box-sizing:border-box}
