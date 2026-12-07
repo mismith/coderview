@@ -1,3 +1,13 @@
+## MiArchive preview
+
+A browser-only preview is hosted at https://mismith-coderview.web.app.
+The 2013 PHP source is preserved below. Its MySQL database was not found; this preview starts with sample code. Import, annotate, and save documents locally in your browser. Use **Clear local data** to remove them. Server login, sharing, passwords, URL imports and replies are unavailable.
+
+Build: `python3 build-archive.py`. Deploy: see [AGENTS.md](AGENTS.md).
+The original SVG icon font is converted to `archive/glyph.ttf` for modern browsers (empty glyph paths normalized, then `svg2ttf@6.0.3`). Original scripts and styles remain preserved; the archive adapter overrides the server interactions. No credentials or old user records are included in the static build.
+
+---
+
 # coderview
 
 Code review made casual
